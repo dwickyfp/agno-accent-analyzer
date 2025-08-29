@@ -1,0 +1,10 @@
+streamlit>=1.28.0
+python-dotenv>=1.0.0
+pathlib
+typing-extensions>=4.0.0
+yt-dlp>=2023.7.6
+ffmpeg-python>=0.2.0
+agno
+openai
+pydantic
+requests
